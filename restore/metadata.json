@@ -1,0 +1,6 @@
+{
+  "name": "TAJ AI",
+  "description": "A mobile-first personal AI assistant with English and Bengali chat, image understanding, local chat history, and customizable settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
